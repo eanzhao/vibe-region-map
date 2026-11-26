@@ -34,7 +34,7 @@ curl -fsSL https://raw.githubusercontent.com/eanzhao/vibe-map/master/install.sh 
 
 This drops `vmap` into `~/.local/bin/` and skills into `~/.vmap/skills/`. If `~/.local/bin` is not on your `$PATH`, the installer prints the line to add to your shell rc.
 
-> Intel Mac (`darwin-x86_64`) is not in the prebuilt matrix yet (GitHub Actions `macos-13` queue is too slow). Build from source for now.
+> Intel Mac (`darwin-x86_64`) is not in the prebuilt set yet. Build from source for now.
 
 **From source** (MoonBit toolchain + local hacking):
 

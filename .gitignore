@@ -39,3 +39,4 @@ __pycache__/
 
 # vmap working state (DAG json + rendered html)
 .vmap/
+dist/
